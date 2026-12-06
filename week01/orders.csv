@@ -1,0 +1,4 @@
+order_id,item,price,quantity
+o1,Laptop,55000.0,1
+o2,"Mouse, wireless",799.0,3
+o3,Monitor,12000.0,2
