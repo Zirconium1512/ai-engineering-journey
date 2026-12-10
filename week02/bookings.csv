@@ -1,0 +1,9 @@
+booking_id,city,nights,price,breakfast
+b1,Nottingham,2,120.0,True
+b2,London,1,180.0,False
+b3,York,3,210.0,True
+b4,London,4,640.0,True
+b5,Nottingham,1,65.0,False
+b6,Edinburgh,2,190.0,True
+b7,London,5,900.0,False
+b8,York,2,150.0,True
